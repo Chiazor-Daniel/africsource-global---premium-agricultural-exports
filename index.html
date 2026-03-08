@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AfricSource | Premium Agricultural Exports</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography,aspect-ratio"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            DEFAULT: "#1B4332", // Deep Forest Green
+                            light: "#2D6A4F",
+                            dark: "#081C15"
+                        },
+                        secondary: "#D4A373", // Warm Earth/Gold
+                        accent: "#74C69D", // Leaf Green
+                        canvas: "#FCFAF7", // Warm Paper
+                    },
+                    fontFamily: {
+                        sans: ["Inter", "sans-serif"],
+                        display: ["Playfair Display", "serif"],
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 30px -10px rgba(0, 0, 0, 0.08)',
+                        'hover': '0 20px 40px -15px rgba(0, 0, 0, 0.12)',
+                    },
+                },
+            },
+        };
+    </script>
+    <style>
+        @layer components {
+            .btn-primary {
+                @apply bg-primary text-white px-8 py-3 rounded-full font-semibold transition-all hover:bg-primary-light hover:shadow-lg active:scale-95 flex items-center justify-center gap-2;
+            }
+            .btn-secondary {
+                @apply border-2 border-primary text-primary px-8 py-3 rounded-full font-semibold transition-all hover:bg-primary hover:text-white hover:shadow-lg active:scale-95 flex items-center justify-center gap-2;
+            }
+            .glass-nav {
+                @apply bg-white/80 backdrop-blur-md border-b border-zinc-200/50;
+            }
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        .organic-clip-1 {
+            clip-path: polygon(10% 0%, 100% 0%, 90% 100%, 0% 100%);
+        }
+        
+        .organic-blob {
+            border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+        }
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "react/": "https://esm.sh/react@^19.2.4/",
+        "react": "https://esm.sh/react@^19.2.4",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+        "@google/genai": "https://esm.sh/@google/genai@^1.41.0"
+      }
+    }
+    </script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-canvas text-zinc-900 font-sans antialiased">
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

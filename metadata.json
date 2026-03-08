@@ -1,0 +1,7 @@
+{
+  "name": "AfricSource Global - Premium Agricultural Exports",
+  "description": "A neo-brutalist professional platform for global agricultural exports, connecting premium African produce to world markets.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
